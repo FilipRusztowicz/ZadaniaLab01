@@ -1,0 +1,17 @@
+
+ Programowanie obiektowe to paradygmat tworzenia aplikacji,
+ który polega na modelowaniu rzeczywistości za pomocą obiektów,
+ Skupiamy się na danych.
+
+Klasa to przepis na stworzenie obiektu. Zawiera ona:
+• Pola: Jakie dane będzie posiadał obiekt (np. klasa `Samochód` zakłada, że każdy samochód będzie miał kolor, markę, przebieg).
+• Metody: Co dany obiekt potrafi robić (np. klasa `Samochód` zakłada, że może on odpalić, jechać, zatrzymać się).
+
+Obiekt to konkretny"byt" w programie, utworzony na podstawie wzorca z klasy.
+• Jeśli Klasą jest ogólnie pojęty `Samochód`, to Obiektem będzie konkretne Czerwone Audi o przebiegu 1200 km.
+• Z jednej Klasy możemy wygenerować dowolną liczbę różnych Obiektów .
+
+Filary Programowania Obiektowego
+• Dziedziczenie : Możliwość tworzenia hierarchii (np. Klasa nadrzędna `Zwierzę` oraz klasy podrzędne dziedziczące jej cechy: `Pies`, `Kot`).
+  Dzięki temu unikamy pisania tego samego kodu wiele razy.
+• Enkapsulacja : Ukrywanie niektórych danych obiektu przed resztą programu, tak aby można było je zmieniać tylko w kontrolowany sposób.

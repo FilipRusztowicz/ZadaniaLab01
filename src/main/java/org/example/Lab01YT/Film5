@@ -1,0 +1,8 @@
+
+STOS vs STERTA  i Zmienne referencyjne
+Typy referencyjne / klasy osłonowe (np. `Integer`, `Boolean`, `String`, Tablice)
+pozwalają na wywoływanie dodatkowych metod (np. `Integer.parseInt()`), ale zużywają nieco więcej pamięci komputera.
+Stos: Przechowuje bezpośrednie wartości dla typów prymitywnych.
+W przypadku typów referencyjnych przechowuje jedynie adres wskazujący na to, gdzie obiekt znajduje się na Stercie.
+Sterta: Przestrzeń, w której dynamicznie alokowana jest pamięć dla większych obiektów i
+typów referencyjnych (np. cała zawartość tekstowa Stringa lub elementy tablicy).

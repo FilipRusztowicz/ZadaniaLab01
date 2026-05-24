@@ -1,0 +1,6 @@
+Instalacja środowiska i pierwszy program
+JDK: Niezbędne do programowania.
+Zmienne środowiskowe: Po instalacji warto wpisać `java -version` w wierszu poleceń. Jeśli nie działa, należy ręcznie dodać ścieżkę do Javy do zmiennej `JAVA_HOME` i `Path`.
+IDE (Środowisko): Najlepszy wybór na start to darmowe IntelliJ IDEA Community Edition.
+Pierwszy program: Nowy projekt w IntelliJ wymaga wskazania zainstalowanego JDK. Uruchomienie wygenerowanego kodu (Hello World) odbywa się zieloną strzałką lub skrótem `Shift+F10`.
+

@@ -1,0 +1,8 @@
+Java
+Obiektowy język programowania stworzony w latach 90.
+Zasada napisz raz, uruchom gdziekolwiek. Kod nie zależy od systemu operacyjnego.
+
+Jak działa Java:
+1. Kod źródłowy pisze się w plikach z rozszerzeniem `.java`.
+2. Kompilator zamienia ten kod na kod bajtowy w plikach z rozszerzeniem `.class` często pakowanych w archiwa `.jar`.
+3. Wirtualna Maszyna Javy (JVM) interpretuje kod bajtowy i uruchamia go na dowolnym systemie.

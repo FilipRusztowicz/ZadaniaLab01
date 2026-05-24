@@ -1,0 +1,10 @@
+Programy javy można pisać w notatnuiku, nie trzeba do tego IDE,
+Klasa i plik: Kod piszemy w pliku tekstowym z rozszerzeniem `.java`.
+Nazewnictwo: Nazwa pliku i nazwa głównej klasy muszą być identyczne (wielkość liter ma znaczenie).
+Camel Case: Klasy zaczynamy wielką literą (np. `HelloWorld`), a nazwy metod i zmiennych małą (np. `wypiszCoś`).
+Metoda startowa: Każdy program w Javie musi posiadać punkt wejścia: `public static void main(String[] args)`.
+Kompilacja: Po napisaniu kodu odpalamy terminal i używamy polecenia `javac NazwaPliku.java`.
+Jeśli kod nie ma błędów, kompilator nie wyrzuci żadnego komunikatu, ale w folderze pojawi się nowy plik `NazwaPliku.class` zawierający
+skompilowany Bytecode.
+Uruchamianie: Aby odpalić program, używamy maszyny wirtualnej (JVM) poleceniem `java NazwaPliku` (bez rozszerzenia `.class`, np. `java HelloWorld`).
+Wynik działania programu wyświetli się w terminalu.
